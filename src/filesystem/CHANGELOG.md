@@ -1,5 +1,15 @@
 # @modelcontextprotocol/server-filesystem
 
+## 2.4.2
+
+### Patch Changes
+
+- [#5704](https://github.com/modelcontextprotocol/servers/pull/5704) [`a2cf253`](https://github.com/modelcontextprotocol/servers/commit/a2cf2533dfc1eb714d72d0d6dbf6ebe91d69a7a2) [@cliffhall](https://github.com/cliffhall) - `edit_file`'s `edits[].oldText` parameter description now states the matching rule the tool applies (exact apart from line endings, else whole lines ignoring leading and trailing whitespace), instead of "must match exactly", which contradicted the tool's own description.
+
+- [#5712](https://github.com/modelcontextprotocol/servers/pull/5712) [`1616778`](https://github.com/modelcontextprotocol/servers/commit/1616778406737639d9d833f2824fb21a64db7632) [@cliffhall](https://github.com/cliffhall) - Ship the repository's `LICENSE` in the npm package, which `package.json` already pointed at but the tarball left out, and correct the README's license section, which said MIT only, to describe the MIT to Apache-2.0 transition terms in that file.
+
+- [#5725](https://github.com/modelcontextprotocol/servers/pull/5725) [`b626625`](https://github.com/modelcontextprotocol/servers/commit/b6266258b2791078b2cd630b4c31178537f35299) [@cliffhall](https://github.com/cliffhall) - Exit on `SIGINT` and `SIGTERM` over stdio as well as Streamable HTTP, so `docker stop` ends the container at once instead of killing it at the timeout ([#5611](https://github.com/modelcontextprotocol/servers/issues/5611)).
+
 ## 2.4.1
 
 ### Patch Changes
