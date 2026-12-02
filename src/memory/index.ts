@@ -2078,7 +2078,7 @@ export function createServer(
     {
       title: "Read Graph",
       description:
-        "Read the entire knowledge graph: every entity with its observations, and every relation. The result grows with the graph, so use this only when you need everything; prefer search_nodes to find entities by keyword and open_nodes to read entities whose names you know.",
+        "Read the knowledge graph: with no options, every entity with its observations and every relation, a result that grows with the graph, so for a large graph prefer search_nodes to find entities by keyword and open_nodes to read entities whose names you know. Pass entityTypes to keep only entities of those types, with the relations that touch one of them; pass observationLimit to cap each entity's observations, and use 0 for names, types and observation counts only, a cheap overview before open_nodes reads the entities you need in full.",
       inputSchema: z.object({
         entityTypes: ReadGraphEntityTypesSchema,
         observationLimit: ObservationLimitSchema,
